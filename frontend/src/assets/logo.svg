@@ -1,0 +1,19 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fcGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="12" fill="url(#fcGrad)" />
+  <path
+    d="M11 15C11 12.7909 12.7909 11 15 11H25C27.2091 11 29 12.7909 29 15V22C29 24.2091 27.2091 26 25 26H18L13 30V26H15C12.7909 26 11 24.2091 11 22V15Z"
+    stroke="white"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <circle cx="16.5" cy="18.5" r="1.5" fill="white" />
+  <circle cx="20" cy="18.5" r="1.5" fill="white" />
+  <circle cx="23.5" cy="18.5" r="1.5" fill="white" />
+</svg>

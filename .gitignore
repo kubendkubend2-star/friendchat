@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets!)
+.env
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+
+# Uploaded avatars
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
